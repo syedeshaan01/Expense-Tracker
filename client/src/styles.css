@@ -1,0 +1,28 @@
+:root{
+  --bg:#f4f6f8;
+  --card:#ffffff;
+  --accent:#0b76ff;
+  --muted:#6b7280;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial; margin:0; background:var(--bg); color:#0f172a}
+.app{display:flex;min-height:100vh}
+.sidebar{width:260px;background:linear-gradient(180deg,var(--accent),#0366d6);color:white;padding:24px}
+.sidebar h2{margin:0 0 12px 0}
+.sidebar .total{margin-top:20px;font-size:18px}
+.sidebar .total span{font-weight:700}
+.main{flex:1;padding:24px}
+.card{background:var(--card);padding:16px;border-radius:8px;margin-bottom:16px;box-shadow:0 6px 20px rgba(11,118,255,0.06)}
+.form{display:flex;gap:8px;align-items:center}
+.form input{padding:10px;border-radius:6px;border:1px solid #e5e7eb}
+.form button{padding:10px 14px;border-radius:6px;border:none;background:var(--accent);color:white}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:flex;justify-content:space-between;align-items:center;padding:12px;border:1px solid #eef2ff;border-radius:8px}
+.item .right{display:flex;align-items:center;gap:8px}
+.item button{padding:6px 10px;border-radius:6px;border:none}
+.item .edit{background:#e7f3ff;color:var(--accent)}
+.item .delete{background:#ffecec;color:#d14343}
+.title{font-weight:600}
+.date{color:var(--muted);font-size:13px}
+.amount{font-weight:800}
